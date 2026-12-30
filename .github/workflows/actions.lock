@@ -11,7 +11,7 @@ workflows:
     '.github/workflows/hypatia-scan.yml':
         - 'metadatastician/standards@de59a42e2b9ab1ea69209663a09117c4f51dfb70'
     '.github/workflows/instant-sync.yml':
-        - 'peter-evans/repository-dispatch@v4.0.1'
+        - 'peter-evans/repository-dispatch@v4.0.2'
     '.github/workflows/label-triage.yml': []
     '.github/workflows/labels.yml': []
     '.github/workflows/mirror.yml':
